@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slashdog_0</title>
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="../site/componetes/componetes_principais.js"></script>
+</head>
+<body>
+   <div class="container text-center">
+  <div class="row align-items-start">
+    <div class="col">
+      <navbar></navbar>
+
+    <div class="sidebar">
+        <center>
+        <iframe id="player" width="100%" height="200"
+            src="https://www.youtube.com/embed/fdzseWA2sIg"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+    </center>
+    </div>    
+
+    <div class="carousel-container">
+        <center>
+        <div class="carousel-slide">
+            <img src="../image/FORTINITE_IMG_1.webp">
+            <img src="../image/FORTINITE_IMG_2.webp">
+            <img src="../image/FORTINITE_IMG_3.webp">
+        </div>
+        <button id="prevBtn">Anterior</button>
+        <button id="nextBtn">Próximo</button>
+    </center>
+    </div>
+    </div>
+    <div class="col">
+      <div class="container">
+        <center>
+        <img src="../image/SLASHDOG.jpg" class="foto-perfil">
+
+        <h1 class="neon">SLASHDOG_0</h1>
+
+        <p class="descricao">🎮 canal de Gameplay de jogos diversos</p>
+
+        <div class="box">
+            <p>O canal foi criado em 1 de outubro de 2020, com 212 vídeos publicados
+            e mais de 35 mil visualizações.</p>
+        </div>
+
+        <div class="box">
+            Conteúdo focado em Gameplay, com consistência e potencial de crescimento.
+        </div>
+
+        <a href="https://www.youtube.com/@slashdog5972" target="_blank" class="botao">
+            🔥 Acessar Canal
+        </a>
+    </center>
+    </div>
+
+    <h2 id="login">Login</h2>
+    </div>
+    <div class="col">
+      <div class="box">
+        <center>
+    <input type="text" id="nome"
+        placeholder="Nome"
+        onkeyup="obterNome()">
+
+    <br><br>
+
+    <input type="email" id="email"
+        placeholder="Email"
+        onkeyup="obterEmail()">
+
+    <br><br>
+
+    <input type="password" id="senha"
+        placeholder="Senha"
+        onkeyup="obterSenha()">
+    </center>
+</div>
+
+<h2>Dados do Usuário</h2>
+
+<table border="1">
+    <tr>
+        <th>Campo</th>
+        <th>Valor</th>
+    </tr>
+
+    <tr>
+        <td>Nome</td>
+        <td id="resultado_nome"></td>
+    </tr>
+
+    <tr>
+        <td>Email</td>
+        <td id="resultado_email"></td>
+    </tr>
+
+    <tr>
+        <td>Senha</td>
+        <td id="resultado_senha"></td>
+    </tr>
+</table>
+
+<script src="../componetes/usuario/nome_usuario.js"></script>
+<script src="../componetes/usuario/email_usuario.js"></script>
+<script src="../componetes/usuario/senha_usuario.js"></script>
+
+<footer-site></footer-site>
+<script>
+function obterNome(){
+    document.getElementById("resultado_nome").innerHTML =
+    document.getElementById("nome").value;
+}
+
+function obterEmail(){
+    document.getElementById("resultado_email").innerHTML =
+    document.getElementById("email").value;
+}
+
+function obterSenha(){
+    document.getElementById("resultado_senha").innerHTML =
+    document.getElementById("senha").value;
+}
+</script>
+
+    <script src="script.js"></script>
+    </div>
+  </div>
+</div>
+</body>
+</html>

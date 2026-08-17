@@ -1,0 +1,371 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+    font-family: Arial, sans-serif;
+    color: white;
+    min-height: 100vh;
+}
+
+
+
+.topo {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+
+
+.topo .container {
+    max-width: 1400px;
+    width: 100%;
+}
+
+
+
+navbar {
+    display: block;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+
+
+.videos {
+    width: 100%;
+}
+
+.video-principal {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+}
+
+.video-principal iframe {
+    width: 100%;
+    height: 350px;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 255, 204, 0.3);
+}
+
+
+.tres-videos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+.tres-videos img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #00ffcc;
+    transition: 0.3s;
+}
+
+.tres-videos img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px #00ffcc;
+}
+
+
+.sobre-canal {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.sobre-conteudo {
+    max-width: 650px;
+    width: 100%;
+    margin: auto;
+}
+
+
+
+.foto-perfil {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 3px solid #00ffcc;
+    box-shadow: 0 0 20px #00ffcc;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+
+.neon {
+    color: #00ffcc;
+
+    text-shadow:
+        0 0 5px #00ffcc,
+        0 0 10px #00ffcc,
+        0 0 20px #00ffcc;
+
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+
+
+
+.descricao {
+    margin-bottom: 25px;
+    color: #ccc;
+    font-size: 18px;
+}
+
+
+.box {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 15px;
+
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(0, 255, 204, 0.2);
+}
+
+
+
+.botao {
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 14px 25px;
+
+    background: #00ffcc;
+
+    color: black;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #00ccaa;
+
+    color: black;
+
+    box-shadow:
+        0 0 10px #00ffcc,
+        0 0 20px #00ffcc;
+
+    transform: translateY(-3px);
+}
+
+.login-flutuante {
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    z-index: 9999;
+}
+
+.login-botao {
+    background: #00ffcc;
+
+    color: #000;
+
+    border: none;
+
+    padding: 15px 22px;
+
+    border-radius: 50px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 10px #00ffcc,
+        0 0 20px rgba(0, 255, 204, 0.4);
+
+    transition: 0.3s;
+}
+
+.login-botao:hover {
+    background: #00ccaa;
+
+    transform: scale(1.05);
+}
+
+.login-caixa {
+    display: none;
+
+    position: absolute;
+
+    right: 0;
+
+    bottom: 65px;
+
+    width: 300px;
+
+    background: #151515;
+
+    border: 1px solid #00ffcc;
+
+    border-radius: 15px;
+
+    padding: 20px;
+
+    box-shadow:
+        0 0 15px rgba(0, 255, 204, 0.5);
+
+    text-align: left;
+}
+
+.login-flutuante:hover .login-caixa {
+    display: block;
+}
+
+
+.login-caixa input {
+    width: 100%;
+
+    padding: 12px;
+
+    margin-bottom: 12px;
+
+    border: 1px solid #333;
+
+    border-radius: 8px;
+
+    background: #222;
+
+    color: white;
+
+    outline: none;
+}
+
+.login-caixa input:focus {
+    border-color: #00ffcc;
+
+    box-shadow: 0 0 8px rgba(0, 255, 204, 0.4);
+}
+
+
+
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 20px;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 12px;
+
+    border: 1px solid #333;
+
+    text-align: center;
+}
+
+th {
+    background: #00ffcc;
+
+    color: black;
+}
+
+
+
+
+button {
+    cursor: pointer;
+}
+
+
+
+
+@media (max-width: 900px) {
+
+    .tres-videos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .video-principal iframe {
+        height: 300px;
+    }
+
+}
+
+
+
+
+@media (max-width: 600px) {
+
+    .topo {
+        padding: 30px 15px;
+    }
+
+    .tres-videos {
+        grid-template-columns: 1fr;
+    }
+
+    .tres-videos img {
+        height: 220px;
+    }
+
+    .video-principal iframe {
+        height: 230px;
+    }
+
+    .neon {
+        font-size: 32px;
+    }
+
+    .foto-perfil {
+        width: 130px;
+        height: 130px;
+    }
+
+    .login-flutuante {
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .login-caixa {
+        width: 280px;
+        right: 0;
+    }
+
+}
